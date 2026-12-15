@@ -45,7 +45,6 @@ nbody-cuda/
 ├── nbody_tiled_colab.ipynb     Colab notebook: all four versions, N up to 50,000
 ├── results/                    Benchmark CSVs (see "Results")
 └── report/
-    ├── Technical_Report.docx   Written report
     └── figures/                Timing, speedup and per-interaction plots
 ```
 
@@ -298,7 +297,7 @@ Main takeaways:
 | `results/benchmark.csv` | CPU-only timings on a local Intel i7-1365U (`g++ -O2`) |
 | `results/cpu_local.csv` | Three repeated local CPU runs per N, with the final position of particle 0 |
 
-The plots in `report/figures/` (`fig1_time.png`, `fig2_speedup.png`, `fig3_per_interaction.png`) and the full discussion are in `report/Technical_Report.docx`.
+Plots of the results are in `report/figures/`: `fig1_time.png`, `fig2_speedup.png` and `fig3_per_interaction.png`.
 
 ---
 
