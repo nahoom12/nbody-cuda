@@ -1,0 +1,5 @@
+platform,N,steps,cpu_ms,gpu_kernel_ms,gpu_total_ms
+local i7-1365U (g++ -O2),500,100,601.5613,,
+local i7-1365U (g++ -O2),1000,100,2364.6470,,
+local i7-1365U (g++ -O2),2000,100,9621.5437,,
+local i7-1365U (g++ -O2),5000,100,65290.7494,,

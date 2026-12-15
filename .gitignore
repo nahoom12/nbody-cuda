@@ -1,0 +1,5 @@
+build/
+nbody_cpu
+src/nbody
+*.zip
+*.o
